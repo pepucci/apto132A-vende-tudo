@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Achadinhos da Casa</title>
+    <meta
+      name="description"
+      content="Catálogo simples de itens usados da casa com lista de interesse via WhatsApp."
+    />
+    <meta name="theme-color" content="#f8f2ea" />
+    <meta property="og:title" content="Achadinhos da Casa" />
+    <meta
+      property="og:description"
+      content="Veja o catálogo e mande sua lista de interesse pelo WhatsApp."
+    />
+    <meta property="og:image" content="" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="page-shell__glow page-shell__glow--left" aria-hidden="true"></div>
+      <div class="page-shell__glow page-shell__glow--right" aria-hidden="true"></div>
+
+      <header class="hero wrapper">
+        <p class="hero__eyebrow">catálogo da casa</p>
+        <div class="hero__content">
+          <div>
+            <h1 id="site-title">Achadinhos que ainda têm história</h1>
+            <p id="site-subtitle">
+              Móveis, eletros e detalhes da casa reunidos em um catálogo direto, leve e fácil de manter.
+            </p>
+          </div>
+          <div class="hero__aside" aria-label="Resumo do catálogo">
+            <p id="hero-highlight">Selecione os itens e envie tudo em uma só mensagem.</p>
+            <div class="hero__meta">
+              <span class="hero__pill" id="hero-count">Carregando catálogo...</span>
+              <a id="hero-whatsapp" class="hero__link" href="#interest-panel">Montar lista</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="wrapper main-content">
+        <section class="filters-panel" aria-labelledby="filters-heading">
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__eyebrow">Filtros</p>
+              <h2 id="filters-heading">Escolha a categoria e o status</h2>
+            </div>
+            <p id="results-summary" class="section-heading__note">Preparando os itens...</p>
+          </div>
+
+          <div class="filter-groups">
+            <div class="filter-group" aria-labelledby="filter-category-title">
+              <p class="filter-group__title" id="filter-category-title">Categoria</p>
+              <div class="filter-group__chips" id="category-filters"></div>
+            </div>
+            <div class="filter-group" aria-labelledby="filter-status-title">
+              <p class="filter-group__title" id="filter-status-title">Status</p>
+              <div class="filter-group__chips" id="status-filters"></div>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="catalog-heading" class="catalog-section">
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__eyebrow">Itens</p>
+              <h2 id="catalog-heading">Prontos para encontrar uma nova casa</h2>
+            </div>
+          </div>
+          <div id="catalog" class="catalog" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <button
+        id="interest-toggle"
+        class="interest-fab"
+        type="button"
+        aria-controls="interest-panel"
+        aria-expanded="false"
+      >
+        <span class="interest-fab__count" id="interest-count">0</span>
+        <span class="interest-fab__label">Sua lista</span>
+      </button>
+
+      <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+      <aside id="interest-panel" class="interest-drawer" aria-labelledby="interest-title" aria-hidden="true">
+        <div class="interest-drawer__header">
+          <div>
+            <p class="section-heading__eyebrow">Lista de interesse</p>
+            <h2 id="interest-title">Itens selecionados</h2>
+          </div>
+          <button id="interest-close" class="icon-button" type="button" aria-label="Fechar lista">
+            ×
+          </button>
+        </div>
+
+        <div id="interest-items" class="interest-items"></div>
+
+        <div class="interest-drawer__footer">
+          <p class="interest-drawer__hint">
+            O WhatsApp abre com a mensagem pronta para você só revisar e enviar.
+          </p>
+          <a
+            id="whatsapp-send"
+            class="whatsapp-button"
+            href="https://wa.me/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Enviar interesse pelo WhatsApp
+          </a>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
