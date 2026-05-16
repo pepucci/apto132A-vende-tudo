@@ -126,6 +126,7 @@ code {
 
 .hero__content {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   padding: 1.4rem;
   border-radius: calc(var(--radius-lg) + 0.4rem);
@@ -212,6 +213,7 @@ code {
 
 .main-content {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.2rem;
   margin-top: 1rem;
 }
@@ -224,9 +226,10 @@ code {
 
 .section-heading {
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   gap: 1rem;
-  align-items: end;
+  align-items: flex-start;
   margin-bottom: 1rem;
 }
 
@@ -236,6 +239,7 @@ code {
 
 .filter-groups {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
@@ -269,7 +273,20 @@ code {
 
 .catalog {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
+}
+
+.hero__content > *,
+.main-content > *,
+.filters-panel > *,
+.catalog-section > *,
+.filter-groups > *,
+.filter-group > *,
+.section-heading > *,
+.item-card__header > *,
+.item-card__body > * {
+  min-width: 0;
 }
 
 .item-card {
@@ -639,6 +656,11 @@ code {
 
   .catalog {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-heading {
+    flex-direction: row;
+    align-items: end;
   }
 
   .interest-fab {
