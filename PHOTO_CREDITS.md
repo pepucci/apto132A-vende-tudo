@@ -17,6 +17,9 @@ As imagens abaixo são apenas exemplos de catálogo. Todas foram baixadas de ban
 - `images/cadeira-01-1.jpg` — https://unsplash.com/photos/a-green-office-chair-is-posed-on-a-white-background-KVU0Sga8vIU
 - `images/diversos-01-1.jpg` — https://unsplash.com/photos/collection-of-decorative-items-on-a-shelf-Zvyium73Ac0
 
+- `images/hw-q600c-zd-1.jpg` — https://shop.samsung.com/br/soundbar-samsung-hw-q600c-com-3-1-2-canais-bluetooth-subwoofer-sem-fio-dolby-atmos-e-acoustic-beam/p
+- `images/hw-q600c-zd-2.jpg` — https://shop.samsung.com/br/soundbar-samsung-hw-q600c-com-3-1-2-canais-bluetooth-subwoofer-sem-fio-dolby-atmos-e-acoustic-beam/p
+
 ## Pexels
 
 - `images/airfryer-01-1.jpg` — https://www.pexels.com/photo/modern-kitchen-with-air-fryer-and-toaster-29461935/
