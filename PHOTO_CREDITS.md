@@ -23,6 +23,9 @@ As imagens abaixo são apenas exemplos de catálogo. Todas foram baixadas de ban
 - `images/aeron-b-graphite-1.png` — https://store.hermanmiller.com/office-chairs-aeron/aeron-chair/100100011.html?lang=en_US
 - `images/aeron-b-graphite-2.png` — https://store.hermanmiller.com/office-chairs-aeron/aeron-chair/100100011.html?lang=en_US
 
+- `images/embody-graphite-black-1.png` — https://store.hermanmiller.com/office-chairs-embody/embody-chair/4737.html?lang=en_US
+- `images/embody-graphite-black-2.png` — https://store.hermanmiller.com/office-chairs-embody/embody-chair/4737.html?lang=en_US
+
 ## Pexels
 
 - `images/airfryer-01-1.jpg` — https://www.pexels.com/photo/modern-kitchen-with-air-fryer-and-toaster-29461935/
