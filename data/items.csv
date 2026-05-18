@@ -1,9 +1,9 @@
-id,title,description,price,dimensions,category,status,images
-sofa-01,Sofá cinza,Sofá 3 lugares em bom estado,1200,"220 x 90 x 85 cm",Móveis,available,"sofa-01-1.jpg|sofa-01-2.jpg"
-mesa-01,Mesa de jantar,Mesa de jantar com 6 lugares,900,"160 x 90 x 75 cm",Móveis,available,"mesa-01-1.jpg|mesa-01-2.jpg"
-geladeira-01,Geladeira inox,Geladeira frost free em bom estado,1800,"70 x 75 x 175 cm",Eletrodomésticos,reserved,"geladeira-01-1.jpg"
-tv-samsung-qn55qn85c,"TV Samsung Neo QLED 55"" QN55QN85CAGXZD","Neo QLED Mini LED 4K com painel 120Hz, Dolby Atmos, Tizen e 4 HDMI 2.1. Comprada em 23/08/2023.",2700,"122,7 x 70,6 x 2,69 cm sem base",Eletrônicos,available,"qn55qn85cagxzd-1.jpg|qn55qn85cagxzd-2.jpg"
-airfryer-01,Air fryer,Air fryer usada poucas vezes,250,"30 x 30 x 35 cm",Cozinha,sold,"airfryer-01-1.jpg"
-quadro-01,Quadro decorativo,Quadro grande para sala,180,"90 x 60 cm",Decoração,available,"quadro-01-1.jpg"
-cadeira-01,Cadeira de escritório,Cadeira confortável com regulagem de altura,350,"60 x 60 x 110 cm",Móveis,available,"cadeira-01-1.jpg"
-diversos-01,Lote diversos,Pequenos objetos vendidos juntos,100,"Variado",Outros,available,"diversos-01-1.jpg"
+id,title,description,price,discount_percent,dimensions,category,status,images
+sofa-01,Sofá cinza,Sofá 3 lugares em bom estado,1200,,"220 x 90 x 85 cm",Móveis,available,"sofa-01-1.jpg|sofa-01-2.jpg"
+mesa-01,Mesa de jantar,Mesa de jantar com 6 lugares,900,,"160 x 90 x 75 cm",Móveis,available,"mesa-01-1.jpg|mesa-01-2.jpg"
+geladeira-01,Geladeira inox,Geladeira frost free em bom estado,1800,,"70 x 75 x 175 cm",Eletrodomésticos,reserved,"geladeira-01-1.jpg"
+tv-samsung-qn55qn85c,"TV Samsung Neo QLED 55"" QN55QN85CAGXZD","Neo QLED Mini LED 4K com painel 120Hz, Dolby Atmos, Tizen e 4 HDMI 2.1. Comprada em 23/08/2023.",2700,10,"122,7 x 70,6 x 2,69 cm sem base",Eletrônicos,available,"qn55qn85cagxzd-1.jpg|qn55qn85cagxzd-2.jpg"
+airfryer-01,Air fryer,Air fryer usada poucas vezes,250,,"30 x 30 x 35 cm",Cozinha,sold,"airfryer-01-1.jpg"
+quadro-01,Quadro decorativo,Quadro grande para sala,180,,"90 x 60 cm",Decoração,available,"quadro-01-1.jpg"
+cadeira-01,Cadeira de escritório,Cadeira confortável com regulagem de altura,350,,"60 x 60 x 110 cm",Móveis,available,"cadeira-01-1.jpg"
+diversos-01,Lote diversos,Pequenos objetos vendidos juntos,100,,"Variado",Outros,available,"diversos-01-1.jpg"

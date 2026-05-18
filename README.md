@@ -31,7 +31,7 @@ O catálogo nasce de `data/items.csv`.
 Cabeçalho obrigatório:
 
 ```csv
-id,title,description,price,dimensions,category,status,images
+id,title,description,price,discount_percent,dimensions,category,status,images
 ```
 
 Campos:
@@ -40,6 +40,7 @@ Campos:
 - `title`: nome que aparece no card.
 - `description`: descrição curta.
 - `price`: valor numérico. O site formata automaticamente em BRL.
+- `discount_percent`: desconto opcional em percentual. Exemplo: `10` para 10% OFF.
 - `dimensions`: medidas ou observação breve.
 - `category`: categoria usada nos filtros.
 - `status`: `available`, `reserved` ou `sold`.
@@ -48,9 +49,9 @@ Campos:
 Exemplo:
 
 ```csv
-id,title,description,price,dimensions,category,status,images
-sofa-01,Sofá cinza,Sofá 3 lugares em bom estado,1200,"220 x 90 x 85 cm",Móveis,available,"sofa-01-1.jpg|sofa-01-2.jpg"
-mesa-01,Mesa de jantar,Mesa de jantar com 6 lugares,900,"160 x 90 x 75 cm",Móveis,available,"mesa-01-1.jpg|mesa-01-2.jpg"
+id,title,description,price,discount_percent,dimensions,category,status,images
+sofa-01,Sofá cinza,Sofá 3 lugares em bom estado,1200,,"220 x 90 x 85 cm",Móveis,available,"sofa-01-1.jpg|sofa-01-2.jpg"
+mesa-01,Mesa de jantar,Mesa de jantar com 6 lugares,900,15,"160 x 90 x 75 cm",Móveis,available,"mesa-01-1.jpg|mesa-01-2.jpg"
 ```
 
 Regras visuais aplicadas automaticamente:
@@ -58,6 +59,7 @@ Regras visuais aplicadas automaticamente:
 - `reserved`: overlay `Reservado`
 - `sold`: overlay `Vendido` e card desabilitado
 - múltiplas imagens: carrossel simples com swipe no mobile
+- `discount_percent`: mostra pill chamativa de desconto, preço antigo riscado e preço final calculado
 
 ## Como adicionar imagens
 

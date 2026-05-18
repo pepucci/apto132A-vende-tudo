@@ -103,6 +103,19 @@ function normalizePrice(value) {
   return Number.parseFloat(raw);
 }
 
+function normalizePercentage(value) {
+  const raw = String(value ?? '').trim();
+  if (!raw) {
+    return 0;
+  }
+
+  if (raw.includes(',')) {
+    return Number.parseFloat(raw.replace(',', '.'));
+  }
+
+  return Number.parseFloat(raw);
+}
+
 function normalizeWhatsAppNumber(value) {
   return String(value || '').replace(/\D/g, '');
 }
@@ -204,6 +217,13 @@ async function buildCatalog() {
       throw new Error(`Preço inválido na linha ${item.__row}: ${item.price}`);
     }
 
+    const discountPercent = normalizePercentage(item.discount_percent);
+    if (!Number.isFinite(discountPercent) || discountPercent < 0 || discountPercent >= 100) {
+      throw new Error(`Desconto inválido na linha ${item.__row}: ${item.discount_percent}`);
+    }
+
+    const finalPrice = Number((price * (1 - discountPercent / 100)).toFixed(2));
+
     const imageFiles = String(item.images || '')
       .split('|')
       .map((entry) => entry.trim())
@@ -227,8 +247,13 @@ async function buildCatalog() {
       id: item.id,
       title: item.title,
       description: item.description,
-      price,
-      formattedPrice: currencyFormatter.format(price),
+      price: finalPrice,
+      originalPrice: price,
+      formattedPrice: currencyFormatter.format(finalPrice),
+      formattedOriginalPrice: currencyFormatter.format(price),
+      discountPercent,
+      hasDiscount: discountPercent > 0,
+      discountLabel: discountPercent > 0 ? `${String(discountPercent).replace(/\.0$/, '')}% OFF` : '',
       dimensions: item.dimensions,
       category: item.category,
       status,

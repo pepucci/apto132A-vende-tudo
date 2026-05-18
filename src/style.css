@@ -180,6 +180,7 @@ code {
 .hero__pill,
 .hero__link,
 .status-pill,
+.promo-pill,
 .filter-chip,
 .item-card__action,
 .interest-fab,
@@ -337,6 +338,19 @@ code {
   white-space: nowrap;
 }
 
+.promo-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.52rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: white;
+  background: linear-gradient(135deg, #ff7a18, #ff3d54);
+  box-shadow: 0 12px 24px rgba(255, 61, 84, 0.22);
+}
+
 .status-pill--available {
   background: rgba(93, 139, 103, 0.14);
   color: #245032;
@@ -418,6 +432,19 @@ code {
   padding: 1rem;
 }
 
+.item-card__promo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.promo-copy {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
 .item-card__header {
   display: flex;
   gap: 0.8rem;
@@ -454,6 +481,25 @@ code {
 .item-card__meta dd {
   margin: 0;
   font-weight: 700;
+}
+
+.item-card__price-block {
+  display: grid;
+  gap: 0.18rem;
+}
+
+.item-card__price-old {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+}
+
+.item-card__price-current {
+  font-size: 1.18rem;
+  line-height: 1.1;
+  color: var(--accent-dark);
 }
 
 .item-card__action,

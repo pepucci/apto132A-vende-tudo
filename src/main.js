@@ -184,6 +184,9 @@ function createCarousel(item) {
 function createCard(item) {
   const selected = state.selectedIds.has(item.id);
   const disabledClass = item.status === 'sold' ? 'is-disabled' : '';
+  const promoMarkup = item.hasDiscount
+    ? `<span class="promo-pill" aria-label="Desconto de ${escapeHtml(item.discountLabel)}">${escapeHtml(item.discountLabel)}</span>`
+    : '';
   const badgeMarkup = item.status === 'available'
     ? '<span class="status-pill status-pill--available">Disponível</span>'
     : `<span class="status-pill status-pill--${item.status}">${escapeHtml(item.statusLabel)}</span>`;
@@ -205,11 +208,15 @@ function createCard(item) {
           </div>
           ${badgeMarkup}
         </div>
+        ${item.hasDiscount ? `<div class="item-card__promo-row">${promoMarkup}<span class="promo-copy">desconto aplicado</span></div>` : ''}
         <p class="item-card__description">${escapeHtml(item.description)}</p>
         <dl class="item-card__meta">
           <div>
             <dt>Preço</dt>
-            <dd>${escapeHtml(item.formattedPrice)}</dd>
+            <dd class="item-card__price-block">
+              ${item.hasDiscount ? `<span class="item-card__price-old">${escapeHtml(item.formattedOriginalPrice)}</span>` : ''}
+              <span class="item-card__price-current">${escapeHtml(item.formattedPrice)}</span>
+            </dd>
           </div>
           <div>
             <dt>Medidas</dt>
