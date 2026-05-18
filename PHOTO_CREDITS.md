@@ -11,6 +11,8 @@ As imagens abaixo são apenas exemplos de catálogo. Todas foram baixadas de ban
 - `images/geladeira-01-1.jpg` — https://unsplash.com/photos/a-modern-kitchen-with-a-marble-island-and-stainless-steel-refrigerator-7chd1yoB8-g
 - `images/tv-01-1.jpg` — https://unsplash.com/photos/a-room-that-has-a-television-on-the-wall-AcsfKek_oeA
 - `images/tv-01-2.jpg` — https://unsplash.com/photos/a-television-sitting-on-a-wall-in-a-living-room-MgcBYxeTmjQ
+- `images/qn55qn85cagxzd-1.jpg` — placeholder reaproveitado de `tv-01-1.jpg`
+- `images/qn55qn85cagxzd-2.jpg` — placeholder reaproveitado de `tv-01-2.jpg`
 - `images/quadro-01-1.jpg` — https://unsplash.com/photos/two-white-wooden-framed-wall-decors-sXKoi7ifLno
 - `images/cadeira-01-1.jpg` — https://unsplash.com/photos/a-green-office-chair-is-posed-on-a-white-background-KVU0Sga8vIU
 - `images/diversos-01-1.jpg` — https://unsplash.com/photos/collection-of-decorative-items-on-a-shelf-Zvyium73Ac0
