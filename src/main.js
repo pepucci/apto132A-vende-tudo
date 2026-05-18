@@ -187,6 +187,9 @@ function createCard(item) {
   const promoMarkup = item.hasDiscount
     ? `<span class="promo-pill" aria-label="Desconto de ${escapeHtml(item.discountLabel)}">${escapeHtml(item.discountLabel)}</span>`
     : '';
+  const highlightMarkup = item.highlightLabel
+    ? `<span class="highlight-pill">${escapeHtml(item.highlightLabel)}</span>`
+    : '';
   const badgeMarkup = item.status === 'available'
     ? '<span class="status-pill status-pill--available">Disponível</span>'
     : `<span class="status-pill status-pill--${item.status}">${escapeHtml(item.statusLabel)}</span>`;
@@ -208,7 +211,7 @@ function createCard(item) {
           </div>
           ${badgeMarkup}
         </div>
-        ${item.hasDiscount ? `<div class="item-card__promo-row">${promoMarkup}<span class="promo-copy">desconto aplicado</span></div>` : ''}
+        ${(item.hasDiscount || item.highlightLabel) ? `<div class="item-card__promo-row">${promoMarkup}${highlightMarkup}${item.hasDiscount ? '<span class="promo-copy">desconto aplicado</span>' : ''}</div>` : ''}
         <p class="item-card__description">${escapeHtml(item.description)}</p>
         <dl class="item-card__meta">
           <div>

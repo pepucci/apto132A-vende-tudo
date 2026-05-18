@@ -31,7 +31,7 @@ O catálogo nasce de `data/items.csv`.
 Cabeçalho obrigatório:
 
 ```csv
-id,title,description,price,discount_percent,dimensions,category,status,images
+id,title,description,price,discount_percent,highlight_label,dimensions,category,status,images
 ```
 
 Campos:
@@ -41,6 +41,7 @@ Campos:
 - `description`: descrição curta.
 - `price`: valor numérico. O site formata automaticamente em BRL.
 - `discount_percent`: desconto opcional em percentual. Exemplo: `10` para 10% OFF.
+- `highlight_label`: destaque opcional para uma pill informativa. Exemplo: `12 anos de garantia`.
 - `dimensions`: medidas ou observação breve.
 - `category`: categoria usada nos filtros.
 - `status`: `available`, `reserved` ou `sold`.
@@ -49,9 +50,10 @@ Campos:
 Exemplo:
 
 ```csv
-id,title,description,price,discount_percent,dimensions,category,status,images
-sofa-01,Sofá cinza,Sofá 3 lugares em bom estado,1200,,"220 x 90 x 85 cm",Móveis,available,"sofa-01-1.jpg|sofa-01-2.jpg"
-mesa-01,Mesa de jantar,Mesa de jantar com 6 lugares,900,15,"160 x 90 x 75 cm",Móveis,available,"mesa-01-1.jpg|mesa-01-2.jpg"
+id,title,description,price,discount_percent,highlight_label,dimensions,category,status,images
+sofa-01,Sofá cinza,Sofá 3 lugares em bom estado,1200,,,"220 x 90 x 85 cm",Móveis,available,"sofa-01-1.jpg|sofa-01-2.jpg"
+mesa-01,Mesa de jantar,Mesa de jantar com 6 lugares,900,15,,"160 x 90 x 75 cm",Móveis,available,"mesa-01-1.jpg|mesa-01-2.jpg"
+cadeira-01,Cadeira premium,Cadeira em ótimo estado,6500,,12 anos de garantia,"68 x 42,54 x 104 cm",Escritório,available,"cadeira-01.jpg"
 ```
 
 Regras visuais aplicadas automaticamente:
@@ -60,6 +62,7 @@ Regras visuais aplicadas automaticamente:
 - `sold`: overlay `Vendido` e card desabilitado
 - múltiplas imagens: carrossel simples com swipe no mobile
 - `discount_percent`: mostra pill chamativa de desconto, preço antigo riscado e preço final calculado
+- `highlight_label`: mostra uma pill informativa para diferenciais como garantia, combo ou item premium
 
 ## Como adicionar imagens
 

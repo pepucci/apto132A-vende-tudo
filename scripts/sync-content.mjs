@@ -254,6 +254,7 @@ async function buildCatalog() {
       discountPercent,
       hasDiscount: discountPercent > 0,
       discountLabel: discountPercent > 0 ? `${String(discountPercent).replace(/\.0$/, '')}% OFF` : '',
+      highlightLabel: String(item.highlight_label || '').trim(),
       dimensions: item.dimensions,
       category: item.category,
       status,

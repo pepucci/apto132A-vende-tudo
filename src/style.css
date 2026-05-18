@@ -181,6 +181,7 @@ code {
 .hero__link,
 .status-pill,
 .promo-pill,
+.highlight-pill,
 .filter-chip,
 .item-card__action,
 .interest-fab,
@@ -349,6 +350,19 @@ code {
   color: white;
   background: linear-gradient(135deg, #ff7a18, #ff3d54);
   box-shadow: 0 12px 24px rgba(255, 61, 84, 0.22);
+}
+
+.highlight-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.52rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #214a34;
+  background: linear-gradient(135deg, #dcf6d8, #bdecc2);
+  box-shadow: 0 10px 22px rgba(93, 139, 103, 0.16);
 }
 
 .status-pill--available {
