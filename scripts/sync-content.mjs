@@ -143,6 +143,14 @@ async function loadSourceFiles() {
 }
 
 async function processImage(fileName) {
+  if (path.isAbsolute(fileName) || fileName.includes('..') || fileName.includes('\\')) {
+    throw new Error(`Nome de imagem inválido: ${fileName}`);
+  }
+
+  if (fileName.includes('/')) {
+    throw new Error(`Imagem deve estar na raiz de images/: ${fileName}`);
+  }
+
   const sourcePath = path.join(imagesDir, fileName);
   const fileExists = await fs
     .access(sourcePath)
@@ -203,10 +211,38 @@ async function buildCatalog() {
 
   const imageCache = new Map();
   const categories = new Set();
+  const usedIds = new Set();
 
   const catalogItems = [];
 
   for (const item of items) {
+    const itemId = String(item.id || '').trim();
+    if (!itemId) {
+      throw new Error(`ID obrigatório ausente na linha ${item.__row}.`);
+    }
+    if (!/^[a-z0-9-]+$/.test(itemId)) {
+      throw new Error(`ID inválido na linha ${item.__row}: ${item.id}`);
+    }
+    if (usedIds.has(itemId)) {
+      throw new Error(`ID duplicado na linha ${item.__row}: ${item.id}`);
+    }
+    usedIds.add(itemId);
+
+    const title = String(item.title || '').trim();
+    if (!title) {
+      throw new Error(`Título obrigatório ausente na linha ${item.__row}.`);
+    }
+
+    const category = String(item.category || '').trim();
+    if (!category) {
+      throw new Error(`Categoria obrigatória ausente na linha ${item.__row}.`);
+    }
+
+    const dimensions = String(item.dimensions || '').trim();
+    if (!dimensions) {
+      throw new Error(`Medidas obrigatórias ausentes na linha ${item.__row}.`);
+    }
+
     const status = item.status?.toLowerCase();
     if (!STATUS_LABELS[status]) {
       throw new Error(`Status inválido na linha ${item.__row}: ${item.status}`);
@@ -241,11 +277,11 @@ async function buildCatalog() {
       images.push(imageCache.get(fileName));
     }
 
-    categories.add(item.category);
+    categories.add(category);
 
     catalogItems.push({
-      id: item.id,
-      title: item.title,
+      id: itemId,
+      title,
       description: item.description,
       price: finalPrice,
       originalPrice: price,
@@ -255,8 +291,8 @@ async function buildCatalog() {
       hasDiscount: discountPercent > 0,
       discountLabel: discountPercent > 0 ? `${String(discountPercent).replace(/\.0$/, '')}% OFF` : '',
       highlightLabel: String(item.highlight_label || '').trim(),
-      dimensions: item.dimensions,
-      category: item.category,
+      dimensions,
+      category,
       status,
       statusLabel: STATUS_LABELS[status],
       isSelectable: status !== 'sold',
